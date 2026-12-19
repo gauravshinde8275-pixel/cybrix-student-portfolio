@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Route Not Found | CYBRIX</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    .error-page {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: var(--space-8) var(--space-5);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+    .error-card {
+      position: relative;
+      z-index: 2;
+      max-width: 560px;
+      width: 100%;
+      padding: var(--space-10) var(--space-8);
+      background: var(--bg-glass-strong);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg), var(--shadow-glow);
+    }
+    .error-hex {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto var(--space-5);
+      display: block;
+    }
+    .error-code {
+      font-family: var(--font-display);
+      font-size: clamp(4.2rem, 12vw, 6.5rem);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      margin-bottom: var(--space-3);
+    }
+    .error-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: var(--space-3);
+    }
+    .error-desc {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      margin-bottom: var(--space-7, 1.75rem);
+    }
+    .error-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--space-3);
+    }
+  </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('cybrix-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <main class="error-page">
+    <div class="hero__grid-bg" aria-hidden="true"></div>
+    <div class="error-card">
+      <svg class="error-hex" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="e-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7DD3FC"/>
+            <stop offset="100%" stop-color="#0284C7"/>
+          </linearGradient>
+        </defs>
+        <path d="M32 6L56 20V44L32 58L8 44V20L32 6Z" stroke="url(#e-grad)" stroke-width="2.5"/>
+        <path d="M39 27L32 22.8L23 28.4V35.6L32 41.2L39 37" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p class="section-eyebrow" style="margin-bottom:var(--space-3)">Signal Lost</p>
+      <h1 class="error-code gradient-text">404</h1>
+      <h2 class="error-title">This route drifted outside the grid.</h2>
+      <p class="error-desc">
+        The page you requested doesn't exist or has been moved. Return to the main CYBRIX portfolio to explore projects, skills, and contact links.
+      </p>
+      <div class="error-actions">
+        <a href="/" class="btn btn-primary">← Back to CYBRIX Home</a>
+        <a href="/#projects" class="btn btn-secondary">View Projects</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,202 @@
+/* ==========================================================================
+   CYBRIX Design System — Refined SKY BLUE & DEEP NAVY Identity
+   Primary Accent: #38BDF8 | Secondary Accent: #7DD3FC
+   Dark Navy Surfaces: #0B1220 / #111C2E / #16243A
+   ========================================================================== */
+
+:root {
+  /* --- Typography Scale --- */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.03125rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.28rem;
+  --text-2xl: 1.54rem;
+  --text-3xl: 1.9rem;
+  --text-4xl: clamp(2.05rem, 3.6vw, 2.85rem);
+  --text-hero: clamp(2.45rem, 5.1vw, 4.1rem);
+
+  /* --- Spacing Scale (4px/8px grid) --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* --- Layout & Radius --- */
+  --container-max: 1200px;
+  --nav-height: 76px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* --- Z-index Scale --- */
+  --z-canvas: 0;
+  --z-base: 1;
+  --z-elevated: 10;
+  --z-sticky: 40;
+  --z-header: 60;
+  --z-progress: 80;
+  --z-cursor: 90;
+  --z-modal: 100;
+  --z-toast: 120;
+
+  /* --- Motion Tokens --- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 160ms;
+  --dur-normal: 280ms;
+  --dur-slow: 520ms;
+  --dur-theme: 360ms;
+}
+
+/* ==========================================================================
+   Theme A: DARK SKY BLUE — Deep Navy & Crisp Sky Accents (Default)
+   ========================================================================== */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-page: #0b1220;
+  --bg-subtle: #111c2e;
+  --bg-surface: #16243a;
+  --bg-surface-hover: #1b2c46;
+  --bg-surface-elevated: #1e314e;
+  --bg-glass: rgba(11, 18, 32, 0.8);
+  --bg-glass-strong: rgba(17, 28, 46, 0.94);
+  --bg-input: rgba(11, 18, 32, 0.9);
+  --bg-chip: rgba(56, 189, 248, 0.1);
+  --bg-chip-hover: rgba(56, 189, 248, 0.18);
+  --bg-code: #0f192b;
+
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-default: rgba(148, 163, 184, 0.22);
+  --border-strong: rgba(56, 189, 248, 0.44);
+  --border-glow: rgba(125, 211, 252, 0.48);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd6e6;
+  --text-muted: #a6b7ce;
+  --text-inverse: #0b1220;
+  --text-on-accent: #07101c;
+
+  --accent-primary: #38bdf8;
+  --accent-primary-bright: #7dd3fc;
+  --accent-secondary: #0ea5e9;
+  --accent-secondary-bright: #7dd3fc;
+  --accent-cyan: #7dd3fc;
+
+  --gradient-brand: linear-gradient(125deg, #38bdf8 0%, #5cc8fa 52%, #7dd3fc 100%);
+  --gradient-text: linear-gradient(112deg, #e0f2fe 0%, #7dd3fc 48%, #38bdf8 100%);
+  --gradient-surface: linear-gradient(160deg, rgba(56, 189, 248, 0.08) 0%, rgba(125, 211, 252, 0.025) 48%, transparent 100%);
+
+  --status-completed-bg: rgba(52, 211, 153, 0.13);
+  --status-completed-text: #6ee7b7;
+  --status-completed-border: rgba(52, 211, 153, 0.34);
+
+  --status-progress-bg: rgba(56, 189, 248, 0.14);
+  --status-progress-text: #7dd3fc;
+  --status-progress-border: rgba(56, 189, 248, 0.36);
+
+  --status-prototype-bg: rgba(148, 163, 184, 0.16);
+  --status-prototype-text: #cbd5e1;
+  --status-prototype-border: rgba(148, 163, 184, 0.34);
+
+  --color-success: #34d399;
+  --color-error: #fb7185;
+  --color-error-bg: rgba(251, 113, 133, 0.12);
+  --color-warning: #38bdf8;
+
+  --shadow-sm: 0 2px 10px rgba(2, 8, 20, 0.34);
+  --shadow-md: 0 12px 32px rgba(2, 8, 20, 0.44);
+  --shadow-lg: 0 28px 68px rgba(2, 8, 20, 0.62);
+  --shadow-glow: 0 20px 54px rgba(2, 8, 20, 0.52), 0 0 38px rgba(56, 189, 248, 0.16);
+  --spotlight-color: rgba(125, 211, 252, 0.11);
+  --grid-line: rgba(148, 163, 184, 0.055);
+  --orb-1: rgba(56, 189, 248, 0.14);
+  --orb-2: rgba(14, 165, 233, 0.1);
+  --orb-3: rgba(125, 211, 252, 0.07);
+}
+
+/* ==========================================================================
+   Theme B: LIGHT SKY MINIMAL — Clean Ice Surface & Accessible Sky Blue
+   ========================================================================== */
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-page: #f4f8fc;
+  --bg-subtle: #e9f1f9;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f8fbff;
+  --bg-surface-elevated: #ffffff;
+  --bg-glass: rgba(244, 248, 252, 0.85);
+  --bg-glass-strong: rgba(255, 255, 255, 0.96);
+  --bg-input: #ffffff;
+  --bg-chip: rgba(2, 132, 199, 0.08);
+  --bg-chip-hover: rgba(2, 132, 199, 0.14);
+  --bg-code: #e7f0f9;
+
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-default: rgba(15, 23, 42, 0.14);
+  --border-strong: rgba(2, 132, 199, 0.42);
+  --border-glow: rgba(3, 105, 161, 0.34);
+
+  --text-primary: #0f172a;
+  --text-secondary: #263345;
+  --text-muted: #45566e;
+  --text-inverse: #ffffff;
+  --text-on-accent: #ffffff;
+
+  --accent-primary: #0284c7;
+  --accent-primary-bright: #0369a1;
+  --accent-secondary: #0ea5e9;
+  --accent-secondary-bright: #0369a1;
+  --accent-cyan: #0284c7;
+
+  --gradient-brand: linear-gradient(125deg, #0369a1 0%, #0284c7 55%, #0ea5e9 100%);
+  --gradient-text: linear-gradient(112deg, #0f172a 0%, #0369a1 52%, #0284c7 100%);
+  --gradient-surface: linear-gradient(160deg, rgba(2, 132, 199, 0.05) 0%, rgba(56, 189, 248, 0.02) 50%, transparent 100%);
+
+  --status-completed-bg: rgba(5, 150, 105, 0.1);
+  --status-completed-text: #047857;
+  --status-completed-border: rgba(5, 150, 105, 0.28);
+
+  --status-progress-bg: rgba(2, 132, 199, 0.1);
+  --status-progress-text: #0369a1;
+  --status-progress-border: rgba(2, 132, 199, 0.28);
+
+  --status-prototype-bg: rgba(71, 85, 105, 0.1);
+  --status-prototype-text: #334155;
+  --status-prototype-border: rgba(71, 85, 105, 0.26);
+
+  --color-success: #059669;
+  --color-error: #be123c;
+  --color-error-bg: rgba(225, 29, 72, 0.08);
+  --color-warning: #0284c7;
+
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.045);
+  --shadow-md: 0 12px 30px rgba(15, 23, 42, 0.075);
+  --shadow-lg: 0 24px 58px rgba(15, 23, 42, 0.14);
+  --shadow-glow: 0 14px 40px rgba(2, 132, 199, 0.14);
+  --spotlight-color: rgba(2, 132, 199, 0.08);
+  --grid-line: rgba(15, 23, 42, 0.04);
+  --orb-1: rgba(56, 189, 248, 0.12);
+  --orb-2: rgba(14, 165, 233, 0.08);
+  --orb-3: rgba(125, 211, 252, 0.09);
+}

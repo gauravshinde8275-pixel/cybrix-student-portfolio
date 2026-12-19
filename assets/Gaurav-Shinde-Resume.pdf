@@ -1,0 +1,100 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6460 >>
+stream
+0.04 0.06 0.12 rg 0 720 595 122 re f
+0.23 0.51 0.96 rg 0 716 595 4 re f
+BT /F2 8.5 Tf 0.38 0.65 0.98 rg 1 0 0 1 46 806 Tm (CYBRIX  |  PERSONAL PORTFOLIO RESUME) Tj ET
+BT /F2 25 Tf 1 1 1 rg 1 0 0 1 46 774 Tm (Gaurav Shinde) Tj ET
+BT /F1 10.5 Tf 0.78 0.84 0.93 rg 1 0 0 1 46 754 Tm (Aspiring Developer  -  First-Year Engineering \(CS & Data Science\)) Tj ET
+BT /F1 8.6 Tf 0.62 0.7 0.82 rg 1 0 0 1 46 734 Tm (gauravshinde8275@gmail.com   |   github.com/gauravshinde8275-pixel   |   @itzz_gauravshinde) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 1 0 0 1 46 688 Tm (PROFILE SUMMARY) Tj ET
+0.9 w 0.82 0.87 0.94 RG 46 683 m 549 683 l S
+BT /F1 9.4 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 667 Tm (First-year Engineering student in Computer Science and Data Science driven by a passion for) Tj ET
+BT /F1 9.4 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 653.5 Tm (building clean, responsive web experiences and practical AI-assisted tools. Operating under) Tj ET
+BT /F1 9.4 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 640 Tm (the personal brand CYBRIX, I focus on combining strong programming fundamentals \(Python, C,) Tj ET
+BT /F1 9.4 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 626.5 Tm (C++\) with modern UI/UX design craft and hands-on frontend development.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 1 0 0 1 46 603 Tm (EDUCATION) Tj ET
+0.9 w 0.82 0.87 0.94 RG 46 598 m 549 598 l S
+BT /F2 10.5 Tf 0.06 0.09 0.16 rg 1 0 0 1 46 582 Tm (First-Year Engineering - Computer Science & Data Science) Tj ET
+BT /F2 9 Tf 0.15 0.39 0.92 rg 1 0 0 1 475 582 Tm (2025 - Present) Tj ET
+BT /F1 9.2 Tf 0.35 0.42 0.52 rg 1 0 0 1 46 568 Tm (Bachelor of Engineering / B.Tech Track \(Undergraduate Student\)) Tj ET
+BT /F1 9 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 554 Tm (Focus areas: Programming logic, Computer Science foundations, Data Science concepts, Web) Tj ET
+BT /F1 9 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 541 Tm (Development, and UI/UX engineering.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 1 0 0 1 46 518 Tm (TECHNICAL SKILLS) Tj ET
+0.9 w 0.82 0.87 0.94 RG 46 513 m 549 513 l S
+BT /F2 9.3 Tf 0.08 0.12 0.2 rg 1 0 0 1 46 497 Tm (Programming Languages:) Tj ET
+BT /F1 9.3 Tf 0.22 0.27 0.35 rg 1 0 0 1 174 497 Tm (Python, C, C++) Tj ET
+BT /F2 9.3 Tf 0.08 0.12 0.2 rg 1 0 0 1 46 481.5 Tm (Web Development:) Tj ET
+BT /F1 9.3 Tf 0.22 0.27 0.35 rg 1 0 0 1 174 481.5 Tm (HTML5, CSS3, JavaScript \(ES6+\), Node.js \(Learning\)) Tj ET
+BT /F2 9.3 Tf 0.08 0.12 0.2 rg 1 0 0 1 46 466 Tm (Design & Tools:) Tj ET
+BT /F1 9.3 Tf 0.22 0.27 0.35 rg 1 0 0 1 174 466 Tm (UI/UX Design, Responsive Layouts, Design Tokens, GitHub) Tj ET
+BT /F2 9.3 Tf 0.08 0.12 0.2 rg 1 0 0 1 46 450.5 Tm (Emerging Focus:) Tj ET
+BT /F1 9.3 Tf 0.22 0.27 0.35 rg 1 0 0 1 174 450.5 Tm (Data Science, AI / Prompt Engineering, AI-Assisted Development \(Google Antigravity\)) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 1 0 0 1 46 427 Tm (FEATURED PROJECTS) Tj ET
+0.9 w 0.82 0.87 0.94 RG 46 422 m 549 422 l S
+BT /F2 10.2 Tf 0.06 0.09 0.16 rg 1 0 0 1 46 406 Tm (Tours & Travelling Website) Tj ET
+BT /F1 8.2 Tf 0.15 0.39 0.92 rg 1 0 0 1 241 406 Tm (Completed  |  HTML5, CSS3, JavaScript, Responsive UI) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 393 Tm (Responsive travel discovery website featuring curated mountain and coastal destination cards,) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 380 Tm (itinerary badges, clear visual hierarchy, and a streamlined booking inquiry experience.) Tj ET
+BT /F2 10.2 Tf 0.06 0.09 0.16 rg 1 0 0 1 46 359 Tm (Cafe Ordering Website) Tj ET
+BT /F1 8.2 Tf 0.15 0.39 0.92 rg 1 0 0 1 241 359 Tm (Completed  |  HTML5, CSS3, JavaScript, Cart Logic) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 346 Tm (Editorial specialty cafe ordering web interface with categorized menus, rich coffee visuals,) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 333 Tm (interactive cart summary workflow, and mobile-first touch-friendly controls.) Tj ET
+BT /F2 10.2 Tf 0.06 0.09 0.16 rg 1 0 0 1 46 312 Tm (Smart Study Assistant) Tj ET
+BT /F1 8.2 Tf 0.15 0.39 0.92 rg 1 0 0 1 241 312 Tm (In Progress  |  HTML5, CSS3, JS, Python, AI / Prompting) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 299 Tm (Unified student productivity workspace concept featuring a circular Pomodoro focus timer, daily) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 286 Tm (task checklist, smart flashcards, and study streak analytics.) Tj ET
+BT /F2 10.2 Tf 0.06 0.09 0.16 rg 1 0 0 1 46 265 Tm (AI Reference Video Editing Software) Tj ET
+BT /F1 8.2 Tf 0.15 0.39 0.92 rg 1 0 0 1 241 265 Tm (Prototype  |  Python, C++, AI / Prompting, UI/UX Design) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 252 Tm (Reference-guided video editing concept exploring multi-track timeline workflows, audio waveform) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 239 Tm (alignment, and AI style-match color grading panels.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 1 0 0 1 46 218 Tm (COMPETITIONS & ACHIEVEMENTS) Tj ET
+0.9 w 0.82 0.87 0.94 RG 46 213 m 549 213 l S
+BT /F2 10 Tf 0.06 0.09 0.16 rg 1 0 0 1 46 197 Tm (BEAUTY & THE BUG UI Design Competition) Tj ET
+BT /F2 8.8 Tf 0.43 0.16 0.85 rg 1 0 0 1 453 197 Tm (BEAUTY_04  |  2026) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 184 Tm (Designed and built CYBRIX \(Personal Student Portfolio Page\) with dual Dark Premium and Light) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 171 Tm (Minimal themes, WCAG-aware contrast tokens, responsive layouts, and 18 functional interactive) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 46 158 Tm (JavaScript features.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 1 0 0 1 46 135 Tm (LEARNING GOALS & INTERESTS) Tj ET
+0.9 w 0.82 0.87 0.94 RG 46 130 m 549 130 l S
+BT /F2 9.3 Tf 0.15 0.39 0.92 rg 1 0 0 1 50 114 Tm (-) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 60 114 Tm (Build production-ready full-stack web apps using JavaScript, Node.js, and Python.) Tj ET
+BT /F2 9.3 Tf 0.15 0.39 0.92 rg 1 0 0 1 50 100 Tm (-) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 60 100 Tm (Deepen hands-on skills in Data Science analytics, machine learning basics, and AI workflows.) Tj ET
+BT /F2 9.3 Tf 0.15 0.39 0.92 rg 1 0 0 1 50 86 Tm (-) Tj ET
+BT /F1 9.1 Tf 0.22 0.27 0.35 rg 1 0 0 1 60 86 Tm (Collaborate on student hackathons, open-source projects, and UI/UX engineering challenges.) Tj ET
+0.75 w 0.86 0.9 0.95 RG 46 48 m 549 48 l S
+BT /F2 8.3 Tf 0.35 0.42 0.52 rg 1 0 0 1 46 32 Tm (CYBRIX  -  Building Ideas Into Digital Experiences.) Tj ET
+BT /F1 8.3 Tf 0.48 0.55 0.65 rg 1 0 0 1 419 32 Tm (Updated 2026  |  Gaurav Shinde) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6908
+%%EOF

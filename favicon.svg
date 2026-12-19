@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cybrix-sky" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cybrix-ice" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0B1220"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" stroke="url(#cybrix-sky)" stroke-width="1.5" stroke-opacity="0.78"/>
+  <path d="M32 13L48.5 22.5V41.5L32 51L15.5 41.5V22.5L32 13Z" stroke="url(#cybrix-sky)" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M39.5 27.5L32 23.2L23.5 28.1V35.9L32 40.8L39.5 36.5" stroke="url(#cybrix-ice)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="40.5" cy="27" r="2.4" fill="#7DD3FC"/>
+  <circle cx="40.5" cy="37" r="2.4" fill="#38BDF8"/>
+</svg>

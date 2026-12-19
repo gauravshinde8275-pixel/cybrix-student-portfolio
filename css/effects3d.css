@@ -1,0 +1,418 @@
+/* ==========================================================================
+   CYBRIX 3D Aesthetic Layer — Multi-Plane Depth, Specular Glare & Motion
+   Adds museum-grade 3D layering without hurting readability or accessibility.
+   ========================================================================== */
+
+/* --- Hero 3D Holographic Stage --- */
+.hero__visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  perspective: 1300px;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.hero__visual.is-dragging {
+  cursor: grabbing;
+}
+
+.hero-3d-canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(560px, 118vw);
+  height: min(560px, 118vw);
+  transform: translate(-50%, -52%);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.94;
+}
+
+@media (max-width: 979px) {
+  .hero-3d-canvas {
+    width: min(460px, 112vw);
+    height: min(460px, 112vw);
+  }
+}
+
+/* 3D Tilting Portrait Stage */
+.portrait-stage {
+  position: relative;
+  z-index: 2;
+  width: min(350px, 80vw);
+  aspect-ratio: 1 / 1;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 0.16s ease-out;
+}
+
+/* Back depth plate floating behind the portrait */
+.portrait-depth-plate {
+  position: absolute;
+  inset: -6px;
+  border-radius: 36px;
+  background: var(--gradient-surface);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 30px 70px rgba(2, 8, 20, 0.42), 0 0 0 1px rgba(56, 189, 248, 0.16);
+  transform: translateZ(-34px) rotate(-4deg);
+  pointer-events: none;
+  transition: transform 0.45s var(--ease-out-expo), opacity 0.35s ease;
+}
+
+.portrait-stage:hover .portrait-depth-plate {
+  transform: translateZ(-48px) rotate(-6.5deg) scale(1.03);
+}
+
+/* Secondary 3D angled prism halo */
+.portrait-orbit {
+  position: absolute;
+  inset: -22px;
+  border-radius: 40px;
+  border: 1.25px dashed var(--border-strong);
+  opacity: 0.58;
+  transform: translateZ(-18px);
+  animation: spinSlow 42s linear infinite;
+  pointer-events: none;
+}
+
+.portrait-orbit--tilted {
+  position: absolute;
+  inset: -38px;
+  border-radius: 50%;
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  box-shadow: 0 0 26px rgba(56, 189, 248, 0.12), inset 0 0 24px rgba(125, 211, 252, 0.06);
+  transform: translateZ(-12px) rotateX(68deg) rotateZ(12deg);
+  pointer-events: none;
+}
+
+[data-theme='light'] .portrait-orbit--tilted {
+  border-color: rgba(2, 132, 199, 0.3);
+  box-shadow: 0 0 22px rgba(2, 132, 199, 0.09);
+}
+
+.portrait-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 6px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, rgba(125, 211, 252, 0.92) 0%, rgba(56, 189, 248, 0.88) 52%, rgba(2, 132, 199, 0.88) 100%);
+  box-shadow:
+    0 24px 64px rgba(2, 8, 20, 0.56),
+    0 0 34px rgba(56, 189, 248, 0.18),
+    inset 0 1px 0 rgba(248, 250, 252, 0.35);
+  transform: translateZ(0px);
+  transform-style: preserve-3d;
+}
+
+[data-theme='light'] .portrait-frame {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.9) 0%, rgba(2, 132, 199, 0.92) 100%);
+  box-shadow:
+    0 24px 54px rgba(15, 23, 42, 0.16),
+    0 0 32px rgba(2, 132, 199, 0.16);
+}
+
+.portrait-frame__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--bg-surface);
+}
+
+/* Specular glass glare tracking cursor across portrait */
+.portrait-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  background: radial-gradient(
+    280px circle at var(--glare-x, 50%) var(--glare-y, 30%),
+    rgba(240, 249, 255, 0.22),
+    rgba(56, 189, 248, 0.08) 32%,
+    transparent 64%
+  );
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  transition: opacity 0.28s ease;
+  z-index: 2;
+}
+
+.portrait-stage:hover .portrait-glare {
+  opacity: 0.72;
+}
+
+[data-theme='light'] .portrait-stage:hover .portrait-glare {
+  opacity: 0.42;
+}
+
+/* Floating badges elevated forward in real 3D Z-space */
+.floating-badge--top {
+  transform: translateZ(46px);
+  animation: float3DTop 5.6s ease-in-out infinite;
+}
+
+.floating-badge--bottom {
+  transform: translateZ(56px);
+  animation: float3DBottom 6.4s ease-in-out infinite;
+}
+
+@keyframes float3DTop {
+  0%, 100% { transform: translateZ(46px) translate3d(0, 0, 0); }
+  50% { transform: translateZ(54px) translate3d(0, -9px, 0); }
+}
+
+@keyframes float3DBottom {
+  0%, 100% { transform: translateZ(56px) translate3d(0, 0, 0); }
+  50% { transform: translateZ(64px) translate3d(0, 8px, 0); }
+}
+
+/* Sleek 3D Mode Switcher Pill beneath portrait */
+.scene3d-controls {
+  position: relative;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 5px;
+  border-radius: var(--radius-full);
+  background: var(--bg-glass-strong);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-md);
+  cursor: default;
+}
+
+.scene3d-controls__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 0.65rem 0 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-primary-bright);
+  border-right: 1px solid var(--border-subtle);
+}
+
+.scene3d-controls__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+  box-shadow: 0 0 8px var(--accent-cyan);
+}
+
+.scene3d-btn {
+  min-height: 32px;
+  padding: 0.32rem 0.82rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-radius: var(--radius-full);
+  transition: all var(--dur-fast) ease;
+}
+
+.scene3d-btn:hover {
+  color: var(--text-primary);
+  background: var(--bg-chip);
+}
+
+.scene3d-btn.is-active {
+  color: var(--text-on-accent);
+  background: var(--gradient-brand);
+  box-shadow: 0 4px 14px rgba(2, 8, 20, 0.24), 0 0 14px rgba(56, 189, 248, 0.24);
+}
+
+.scene3d-hint {
+  position: relative;
+  z-index: 4;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-top: -0.75rem;
+}
+
+/* --- 3D Perspective Project Cards with Inner Z-Parallax & Glare --- */
+.projects-grid {
+  perspective: 1400px;
+}
+
+.project-card.tilt-card {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  overflow: visible;
+}
+
+.project-card.tilt-card .project-card__media {
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  overflow: hidden;
+  transform: translateZ(0);
+  transform-style: preserve-3d;
+}
+
+.project-card.tilt-card .project-card__media-overlay {
+  transform: translateZ(26px);
+  pointer-events: none;
+}
+
+.project-card.tilt-card .project-card__body {
+  transform: translateZ(14px);
+}
+
+/* Glossy dynamic glare across tilted cards */
+.tilt-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    360px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(240, 249, 255, 0.14),
+    rgba(56, 189, 248, 0.07) 30%,
+    transparent 62%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+  z-index: 5;
+}
+
+.tilt-card:hover::after {
+  opacity: 1;
+}
+
+[data-theme='light'] .tilt-card::after {
+  background: radial-gradient(
+    360px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(255, 255, 255, 0.56),
+    rgba(2, 132, 199, 0.06) 35%,
+    transparent 62%
+  );
+}
+
+/* Also give subtle 3D elevation to stat & pillar cards */
+.stats-grid,
+.pillars-grid {
+  perspective: 1200px;
+}
+
+.stat-card.tilt-card,
+.pillar-card.tilt-card {
+  will-change: transform;
+  transform-style: preserve-3d;
+}
+
+/* --- 3D Layered Modal Entrance --- */
+.modal {
+  perspective: 1400px;
+}
+
+@keyframes modal3DIn {
+  from {
+    opacity: 0;
+    transform: rotateX(11deg) translate3d(0, 28px, -40px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: rotateX(0deg) translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.modal.is-open .modal__dialog {
+  animation: modal3DIn 0.44s var(--ease-out-expo);
+  transform-origin: center 30%;
+}
+
+/* --- 3D Theme Toggle Micro-Spin --- */
+.theme-toggle svg {
+  transition: transform 0.5s var(--ease-spring);
+}
+
+.theme-toggle:active svg {
+  transform: rotateY(180deg) scale(0.86);
+}
+
+/* --- 3D Skill Tag Lift --- */
+.skill-tag {
+  transform-style: preserve-3d;
+}
+
+.skill-tag:hover {
+  transform: translate3d(0, -3px, 6px);
+  box-shadow: 0 10px 24px rgba(2, 8, 20, 0.22), 0 0 16px rgba(56, 189, 248, 0.16);
+}
+
+/* Laptop above-the-fold framing (e.g. 1366x768) */
+@media (max-height: 820px) and (min-width: 980px) {
+  .hero {
+    padding-top: calc(var(--nav-height) + var(--space-5));
+    padding-bottom: var(--space-10);
+  }
+  .portrait-stage {
+    width: 305px;
+  }
+  .hero-3d-canvas {
+    width: 470px;
+    height: 470px;
+  }
+  .hero__status {
+    margin-bottom: var(--space-4);
+  }
+  .hero__headline {
+    margin-bottom: var(--space-3);
+  }
+  .hero__typing-line {
+    margin-bottom: var(--space-4);
+  }
+  .hero__bio {
+    margin-bottom: var(--space-5);
+  }
+  .hero__cta-group {
+    margin-bottom: var(--space-5);
+  }
+}
+
+/* Reduced Motion Safety */
+@media (prefers-reduced-motion: reduce) {
+  .portrait-stage,
+  .portrait-depth-plate,
+  .portrait-orbit--tilted,
+  .project-card.tilt-card,
+  .tilt-card::after,
+  .portrait-glare {
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .floating-badge--top,
+  .floating-badge--bottom {
+    animation: none !important;
+  }
+
+  .scene3d-hint {
+    display: none;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .portrait-glare,
+  .tilt-card::after {
+    display: none;
+  }
+}

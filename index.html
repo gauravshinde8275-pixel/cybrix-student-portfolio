@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CYBRIX — Gaurav Shinde | Student Portfolio</title>
+  <meta
+    name="description"
+    content="CYBRIX is the personal student portfolio of Gaurav Shinde — First-Year Computer Science & Data Science engineering student, aspiring developer, and UI/UX enthusiast."
+  />
+  <meta name="author" content="Gaurav Shinde" />
+  <meta name="theme-color" content="#0b1220" id="theme-color-meta" />
+  <meta property="og:title" content="CYBRIX — Gaurav Shinde | Building Ideas Into Digital Experiences." />
+  <meta property="og:description" content="Personal student portfolio showcasing programming skills, web projects, AI/Data Science interests, and engineering journey." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CYBRIX — Gaurav Shinde | Student Portfolio" />
+  <meta name="twitter:description" content="First-Year CS & Data Science engineering student building modern web experiences and AI-assisted tools." />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Gaurav Shinde",
+      "alternateName": "CYBRIX",
+      "jobTitle": "Aspiring Developer & First-Year Engineering Student (CS & Data Science)",
+      "email": "mailto:gauravshinde8275@gmail.com",
+      "sameAs": [
+        "https://github.com/gauravshinde8275-pixel",
+        "https://www.instagram.com/itzz_gauravshinde/",
+        "https://www.linkedin.com/in/nakul-shelke-9113b6431"
+      ]
+    }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Theme Bootstrap (defaults to Dark Premium; persists user choice) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('cybrix-theme');
+        var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('theme-color-meta');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f4f8fc' : '#0b1220');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/effects3d.css" />
+  <link rel="stylesheet" href="css/worldclass.css" />
+</head>
+<body>
+  <!-- Tasteful Preloader (auto-dismisses fast, never blocks content) -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__mark" viewBox="0 0 64 64" fill="none">
+        <defs>
+          <linearGradient id="pre-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7DD3FC"/>
+            <stop offset="100%" stop-color="#0284C7"/>
+          </linearGradient>
+        </defs>
+        <path d="M32 6L56 20V44L32 58L8 44V20L32 6Z" stroke="url(#pre-grad)" stroke-width="2.6"/>
+        <path d="M39 27L32 22.8L23 28.4V35.6L32 41.2L39 37" stroke="#F8FAFC" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="preloader__text">CYBRIX</span>
+      <span class="preloader__bar"><span class="preloader__fill"></span></span>
+    </div>
+  </div>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Reading / Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Interactive Cursor Effects (Fine Pointer Desktop Only) -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="CYBRIX Home">
+        <svg class="brand-logo__mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-logo-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#7DD3FC"/>
+              <stop offset="55%" stop-color="#38BDF8"/>
+              <stop offset="100%" stop-color="#0284C7"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#0B1220" stroke="url(#nav-logo-grad)" stroke-width="2.5"/>
+          <path d="M32 14L47.5 23V41L32 50L16.5 41V23L32 14Z" stroke="url(#nav-logo-grad)" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M39 27.8L32 23.8L24 28.4V35.6L32 40.2L39 36.2" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="40" cy="27.2" r="2.5" fill="#7DD3FC"/>
+          <circle cx="40" cy="36.8" r="2.5" fill="#38BDF8"/>
+        </svg>
+        <span>CYBRIX<span class="brand-logo__dot">.</span></span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="desktop-nav">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" data-open-cmd aria-label="Open command palette">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <span>Search</span>
+          <kbd class="cmd-kbd">Ctrl K</kbd>
+        </button>
+
+        <a
+          href="assets/Gaurav-Shinde-Resume.pdf"
+          download="Gaurav-Shinde-Resume.pdf"
+          class="btn btn-secondary btn-sm nav-resume-btn"
+          data-resume-download
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle Light / Dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav__backdrop" id="mobile-nav-backdrop"></div>
+    <div class="mobile-nav__panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <ul class="mobile-nav__links">
+        <li><a href="#home" class="mobile-nav__link is-active">Home <span aria-hidden="true">→</span></a></li>
+        <li><a href="#about" class="mobile-nav__link">About <span aria-hidden="true">→</span></a></li>
+        <li><a href="#skills" class="mobile-nav__link">Skills <span aria-hidden="true">→</span></a></li>
+        <li><a href="#projects" class="mobile-nav__link">Projects <span aria-hidden="true">→</span></a></li>
+        <li><a href="#education" class="mobile-nav__link">Journey <span aria-hidden="true">→</span></a></li>
+        <li><a href="#contact" class="mobile-nav__link">Contact <span aria-hidden="true">→</span></a></li>
+      </ul>
+
+      <div class="mobile-nav__footer">
+        <a
+          href="assets/Gaurav-Shinde-Resume.pdf"
+          download="Gaurav-Shinde-Resume.pdf"
+          class="btn btn-primary"
+          data-resume-download
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Download Resume</span>
+        </a>
+        <button type="button" class="btn btn-secondary" data-copy-email="gauravshinde8275@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span>Copy Email</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- ================================================================
+         1. HOME / HERO SECTION
+         ================================================================ -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="ambient-orb ambient-orb--1" aria-hidden="true"></div>
+      <div class="ambient-orb ambient-orb--2" aria-hidden="true"></div>
+      <div class="ambient-orb ambient-orb--3" aria-hidden="true"></div>
+      <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <div class="hero__status hero-stagger" style="--delay: 40ms">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>BEAUTY_04 · First-Year CS &amp; Data Science Student</span>
+          </div>
+
+          <p class="hero__greeting hero-stagger" style="--delay: 110ms">// hello_world, I am</p>
+          <p class="hero__name hero-stagger" style="--delay: 160ms">Gaurav Shinde · <span class="gradient-text">CYBRIX</span></p>
+
+          <h1 class="hero__headline hero-stagger" style="--delay: 220ms">
+            Building Ideas Into <span class="gradient-text">Digital Experiences.</span>
+          </h1>
+
+          <div class="hero__typing-line hero-stagger" style="--delay: 300ms" aria-live="polite">
+            <span class="hero__typing-prefix">&gt;</span>
+            <span class="hero__typing-text" id="typing-text">Aspiring Developer</span><span class="typing-caret" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero__bio hero-stagger" style="--delay: 370ms">
+            First-year Engineering student in Computer Science &amp; Data Science turning curiosity
+            into clean web interfaces, practical software, and AI-powered tools.
+          </p>
+
+          <div class="hero__cta-group hero-stagger" style="--delay: 440ms">
+            <a href="#projects" class="btn btn-primary btn-magnetic">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-magnetic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>Contact Me</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-copy-email="gauravshinde8275@gmail.com" aria-label="Copy email address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="hero__socials hero-stagger" style="--delay: 520ms">
+            <span class="hero__social-label">Connect</span>
+            <a href="https://github.com/gauravshinde8275-pixel" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.instagram.com/itzz_gauravshinde/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://www.linkedin.com/in/nakul-shelke-9113b6431" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="assets/Gaurav-Shinde-Resume.pdf" download="Gaurav-Shinde-Resume.pdf" class="social-pill" data-resume-download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+              </svg>
+              <span>Resume PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual hero-stagger" style="--delay: 260ms">
+          <canvas class="hero-3d-canvas" id="hero-3d-canvas" aria-hidden="true"></canvas>
+
+          <div class="portrait-stage" id="portrait-stage">
+            <div class="portrait-depth-plate" aria-hidden="true"></div>
+            <div class="portrait-orbit" aria-hidden="true"></div>
+            <div class="portrait-orbit--tilted" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <div class="portrait-frame__inner">
+                <img
+                  src="assets/images/profile.jpg?v=2"
+                  alt="Portrait of Gaurav Shinde, creator of CYBRIX"
+                  width="640"
+                  height="640"
+                  class="portrait-img"
+                />
+                <div class="portrait-glare" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge--top">
+              <div class="floating-badge__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <div>
+                <span class="floating-badge__title">Aspiring Developer</span>
+                <span class="floating-badge__sub">Web · Python · AI</span>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge--bottom">
+              <div class="floating-badge__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                  <path d="M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <div>
+                <span class="floating-badge__title">CS &amp; Data Science</span>
+                <span class="floating-badge__sub">First-Year Engineering</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="scene3d-controls" role="group" aria-label="Interactive 3D backdrop geometry">
+            <span class="scene3d-controls__label">
+              <span class="scene3d-controls__dot" aria-hidden="true"></span>
+              3D
+            </span>
+            <button type="button" class="scene3d-btn is-active" data-3d-mode="core" aria-pressed="true">Core</button>
+            <button type="button" class="scene3d-btn" data-3d-mode="cube" aria-pressed="false">Cube</button>
+            <button type="button" class="scene3d-btn" data-3d-mode="helix" aria-pressed="false">Helix</button>
+          </div>
+          <p class="scene3d-hint">Drag to spin 3D stage · Move cursor for depth</p>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ================================================================
+         2. ABOUT ME SECTION
+         ================================================================ -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 · About Me</span>
+          <h2 class="section-title">Driven by Logic, <span class="gradient-text">Shaped by Design.</span></h2>
+          <p class="section-subtitle">
+            I believe great software sits where reliable engineering meets thoughtful, intuitive user experience.
+          </p>
+        </div>
+
+        <!-- Animated Statistics -->
+        <div class="stats-grid reveal" id="stats-grid" style="--reveal-delay: 80ms">
+          <div class="stat-card spotlight-card tilt-card">
+            <div class="stat-card__value gradient-text" data-counter="4" data-suffix="+">4+</div>
+            <div class="stat-card__label">Featured Projects</div>
+            <div class="stat-card__detail">Web apps &amp; AI concepts</div>
+          </div>
+          <div class="stat-card spotlight-card tilt-card">
+            <div class="stat-card__value gradient-text" data-counter="11" data-suffix="">11</div>
+            <div class="stat-card__label">Core Technologies</div>
+            <div class="stat-card__detail">Code, web, UI/UX &amp; AI</div>
+          </div>
+          <div class="stat-card spotlight-card tilt-card">
+            <div class="stat-card__value gradient-text" data-counter="3" data-suffix="">3</div>
+            <div class="stat-card__label">Skill Domains</div>
+            <div class="stat-card__detail">Programming, Web &amp; Data</div>
+          </div>
+          <div class="stat-card spotlight-card tilt-card">
+            <div class="stat-card__value gradient-text" data-counter="100" data-suffix="%">100%</div>
+            <div class="stat-card__label">Hands-On Learning</div>
+            <div class="stat-card__detail">Built to evolve every semester</div>
+          </div>
+        </div>
+
+        <!-- About Bento Grid -->
+        <div class="about-bento">
+          <article class="card about-card spotlight-card reveal reveal-left">
+            <h3 class="about-card__title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+              <span>Who I Am</span>
+            </h3>
+            <p class="about-card__prose">
+              I'm <strong>Gaurav Shinde</strong>, a first-year Engineering student specializing in
+              <strong>Computer Science and Data Science</strong>. Under my personal digital identity,
+              <strong>CYBRIX</strong>, I document my growth as an aspiring developer who loves turning
+              raw ideas into functional, visually refined digital products.
+            </p>
+            <p class="about-card__prose">
+              My journey started with the logic of <strong>C, C++, and Python</strong>, and quickly
+              expanded into modern web development with <strong>HTML, CSS, JavaScript, and Node.js</strong>.
+              Today, I combine clean frontend craft with growing interests in <strong>Artificial Intelligence,
+              Data Science, and Prompt Engineering</strong> to build smarter experiences that genuinely help people.
+            </p>
+            <p class="about-card__prose">
+              Every project—whether for a UI competition like <strong>BEAUTY &amp; THE BUG (BEAUTY_04)</strong>
+              or a personal experiment—is a stepping stone toward my goal of becoming a versatile full-stack
+              and AI-focused software engineer.
+            </p>
+          </article>
+
+          <aside class="about-highlights reveal reveal-right">
+            <div class="card about-card spotlight-card">
+              <h3 class="about-card__title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+                <span>Quick Profile</span>
+              </h3>
+              <ul class="info-list">
+                <li class="info-list__item">
+                  <span class="info-list__key">Brand</span>
+                  <span class="info-list__val">CYBRIX</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__key">Role</span>
+                  <span class="info-list__val">Aspiring Developer</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__key">Education</span>
+                  <span class="info-list__val">First-Year Engineering</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__key">Branch</span>
+                  <span class="info-list__val">CS &amp; Data Science</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__key">Focus</span>
+                  <span class="info-list__val">Web Dev · AI · UI/UX</span>
+                </li>
+                <li class="info-list__item">
+                  <span class="info-list__key">Email</span>
+                  <span class="info-list__val">gauravshinde8275@gmail.com</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <!-- 3 Interest Pillars -->
+        <div class="pillars-grid">
+          <div class="card pillar-card spotlight-card tilt-card reveal" style="--reveal-delay: 60ms">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Core Programming</h3>
+            <p class="pillar-card__desc">
+              Strengthening algorithmic thinking and data structures through C, C++, and Python problem solving.
+            </p>
+          </div>
+
+          <div class="card pillar-card spotlight-card tilt-card reveal" style="--reveal-delay: 140ms">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">Web &amp; UI/UX Craft</h3>
+            <p class="pillar-card__desc">
+              Designing responsive, accessible interfaces with modern HTML, CSS, JavaScript, and design systems.
+            </p>
+          </div>
+
+          <div class="card pillar-card spotlight-card tilt-card reveal" style="--reveal-delay: 220ms">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"/>
+                <circle cx="9" cy="14" r="1"/>
+                <circle cx="15" cy="14" r="1"/>
+              </svg>
+            </div>
+            <h3 class="pillar-card__title">AI &amp; Data Science</h3>
+            <p class="pillar-card__desc">
+              Exploring data workflows, prompt engineering, and AI-assisted development to accelerate real projects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. SKILLS & TECHNOLOGIES SECTION
+         ================================================================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 · Skills &amp; Technologies</span>
+          <h2 class="section-title">My Technical <span class="gradient-text">Toolkit.</span></h2>
+          <p class="section-subtitle">
+            Click any skill tag to inspect its qualitative learning stage, focus areas, and related projects — zero fabricated percentages.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="skill-filter-bar" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn is-active" data-skill-filter="all" role="tab" aria-selected="true">
+            <span>All Skills</span>
+            <span class="filter-count">11</span>
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="programming" role="tab" aria-selected="false">
+            <span>Programming</span>
+            <span class="filter-count">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="web" role="tab" aria-selected="false">
+            <span>Web Development</span>
+            <span class="filter-count">4</span>
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="other" role="tab" aria-selected="false">
+            <span>Other Skills</span>
+            <span class="filter-count">4</span>
+          </button>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-groups" id="skills-groups" aria-live="polite">
+            <!-- Populated dynamically by js/main.js from js/data.js -->
+          </div>
+
+          <aside class="skill-inspector reveal reveal-right" id="skill-inspector" aria-live="polite" aria-label="Selected skill details">
+            <!-- Populated dynamically when a skill tag is selected -->
+          </aside>
+        </div>
+
+        <div class="ecosystem-wrap reveal">
+          <div class="ecosystem-header">
+            <h3>Technology Ecosystem</h3>
+            <p>How core fundamentals, web interfaces, and AI/Data connect across CYBRIX.</p>
+          </div>
+          <div class="ecosystem-grid" id="ecosystem-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. PROJECTS SHOWCASE SECTION
+         ================================================================ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 · Projects Showcase</span>
+          <h2 class="section-title">Selected <span class="gradient-text">Builds &amp; Concepts.</span></h2>
+          <p class="section-subtitle">
+            From responsive web experiences to AI-assisted productivity tools. Filter by category or status, and open any project for the full breakdown.
+          </p>
+        </div>
+
+        <div class="projects-controls reveal">
+          <div class="projects-search-row">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <label for="project-search" class="sr-only">Search projects</label>
+              <input type="search" id="project-search" class="search-input" placeholder="Search projects by title, stack, or topic (e.g. Python, cafe, AI)..." autocomplete="off" />
+              <button type="button" id="project-search-clear" class="search-clear" aria-label="Clear project search" hidden>×</button>
+            </div>
+            <div class="sort-wrap">
+              <label for="project-sort" class="sort-label">Sort</label>
+              <select id="project-sort" class="sort-select">
+                <option value="featured">Featured Order</option>
+                <option value="az">Title (A → Z)</option>
+                <option value="status">By Status</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="projects-toolbar" style="margin-bottom:0">
+            <div class="filter-bar" id="project-filter-bar" role="tablist" aria-label="Filter projects">
+              <button type="button" class="filter-btn is-active" data-project-filter="all" role="tab" aria-selected="true">
+                <span>All Projects</span>
+                <span class="filter-count" data-count-for="all">4</span>
+              </button>
+              <button type="button" class="filter-btn" data-project-filter="web" role="tab" aria-selected="false">
+                <span>Web Dev</span>
+                <span class="filter-count" data-count-for="web">2</span>
+              </button>
+              <button type="button" class="filter-btn" data-project-filter="ai" role="tab" aria-selected="false">
+                <span>AI &amp; Tools</span>
+                <span class="filter-count" data-count-for="ai">2</span>
+              </button>
+              <button type="button" class="filter-btn" data-project-filter="completed" role="tab" aria-selected="false">
+                <span>Completed</span>
+                <span class="filter-count" data-count-for="completed">2</span>
+              </button>
+              <button type="button" class="filter-btn" data-project-filter="progress" role="tab" aria-selected="false">
+                <span>In Progress</span>
+                <span class="filter-count" data-count-for="progress">2</span>
+              </button>
+            </div>
+            <p class="projects-result-count" id="projects-result-count" aria-live="polite">Showing 4 of 4 projects</p>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated dynamically by js/main.js from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. EDUCATION & LEARNING JOURNEY SECTION
+         ================================================================ -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">04 · Education &amp; Journey</span>
+          <h2 class="section-title">Learning Timeline &amp; <span class="gradient-text">Roadmap.</span></h2>
+          <p class="section-subtitle">
+            Every milestone shaping my path from first-year foundations to building intelligent, production-ready software.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <div class="timeline__track" aria-hidden="true">
+            <div class="timeline__progress" id="timeline-progress"></div>
+          </div>
+          <!-- Timeline milestones populated dynamically by js/main.js -->
+        </div>
+
+        <div class="achievements-wrap">
+          <div class="achievements-heading reveal">
+            <h3>Competitions, Milestones &amp; Certifications</h3>
+            <p>Verified entries only — upcoming certificates will be added directly as completed.</p>
+          </div>
+          <div class="achievements-grid" id="achievements-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. CONTACT SECTION
+         ================================================================ -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 · Contact</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Meaningful.</span></h2>
+          <p class="section-subtitle">
+            Open to collaborations, student hackathons, design feedback, and engineering opportunities. Reach out directly or send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal reveal-left">
+            <div class="card contact-intro-card spotlight-card">
+              <h3>Connect with Gaurav</h3>
+              <p>
+                Whether you want to talk about web development, AI tools, Data Science, or a potential
+                project collaboration — I'd love to hear from you.
+              </p>
+            </div>
+
+            <div class="contact-methods">
+              <!-- Email -->
+              <div class="card contact-card spotlight-card">
+                <div class="contact-card__left">
+                  <div class="contact-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                      <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                  </div>
+                  <div class="contact-card__meta">
+                    <span class="contact-card__label">Email</span>
+                    <a href="mailto:gauravshinde8275@gmail.com" class="contact-card__value">gauravshinde8275@gmail.com</a>
+                  </div>
+                </div>
+                <div class="contact-card__actions">
+                  <button
+                    type="button"
+                    class="btn btn-secondary btn-sm copy-btn"
+                    data-copy-email="gauravshinde8275@gmail.com"
+                    aria-label="Copy email address"
+                  >
+                    <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                    </svg>
+                    <span class="copy-label">Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- GitHub -->
+              <div class="card contact-card spotlight-card">
+                <div class="contact-card__left">
+                  <div class="contact-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                  </div>
+                  <div class="contact-card__meta">
+                    <span class="contact-card__label">GitHub</span>
+                    <a href="https://github.com/gauravshinde8275-pixel" target="_blank" rel="noopener noreferrer" class="contact-card__value">github.com/gauravshinde8275-pixel</a>
+                  </div>
+                </div>
+                <div class="contact-card__actions">
+                  <a href="https://github.com/gauravshinde8275-pixel" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Open GitHub profile in new tab">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Instagram -->
+              <div class="card contact-card spotlight-card">
+                <div class="contact-card__left">
+                  <div class="contact-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                  </div>
+                  <div class="contact-card__meta">
+                    <span class="contact-card__label">Instagram</span>
+                    <a href="https://www.instagram.com/itzz_gauravshinde/" target="_blank" rel="noopener noreferrer" class="contact-card__value">@itzz_gauravshinde</a>
+                  </div>
+                </div>
+                <div class="contact-card__actions">
+                  <a href="https://www.instagram.com/itzz_gauravshinde/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Open Instagram profile in new tab">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- LinkedIn -->
+              <div class="card contact-card spotlight-card">
+                <div class="contact-card__left">
+                  <div class="contact-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                      <rect x="2" y="9" width="4" height="12"/>
+                      <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                  </div>
+                  <div class="contact-card__meta">
+                    <span class="contact-card__label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/nakul-shelke-9113b6431" target="_blank" rel="noopener noreferrer" class="contact-card__value">linkedin.com/in/nakul-shelke-9113b6431</a>
+                  </div>
+                </div>
+                <div class="contact-card__actions">
+                  <a href="https://www.linkedin.com/in/nakul-shelke-9113b6431" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Open LinkedIn profile in new tab">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form -->
+          <div class="card contact-form-card spotlight-card reveal reveal-right">
+            <h3>Send a Message</h3>
+            <p class="contact-form-card__sub">Fill any fields to personalize your draft, or click <strong>Prepare Email Message</strong> directly.</p>
+
+            <div
+              class="form-error-summary"
+              id="form-error-summary"
+              role="alert"
+              tabindex="-1"
+              hidden
+            ></div>
+
+            <form id="contact-form" novalidate>
+              <!-- Honeypot spam trap (invisible to humans & screen readers) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="contact-website">Leave blank</label>
+                <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    class="form-control"
+                    placeholder="e.g. Aarav Kulkarni"
+                    autocomplete="name"
+                    aria-describedby="name-error"
+                  />
+                  <p class="field-error" id="name-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    class="form-control"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    aria-describedby="email-error"
+                  />
+                  <p class="field-error" id="email-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  class="form-control"
+                  placeholder="Portfolio Inquiry — Contact (optional custom topic)"
+                  aria-describedby="subject-error"
+                />
+                <p class="field-error" id="subject-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-control"
+                  rows="5"
+                  placeholder="Optional — write your note or leave blank to use the ready email template..."
+                  aria-describedby="message-error"
+                ></textarea>
+                <p class="field-error" id="message-error" role="alert"></p>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="contact-submit">
+                  <svg class="submit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"/>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                  </svg>
+                  <span class="btn-spinner" hidden aria-hidden="true"></span>
+                  <span class="submit-label">Prepare Email Message</span>
+                </button>
+                <span class="form-note">Honest static handoff — opens your email client with the draft.</span>
+              </div>
+            </form>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+              <div class="form-success__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <h4>Message Prepared Successfully</h4>
+              <p id="form-success-text">
+                Thank you for reaching out! Your message passed validation. Open your email client below to send it directly to Gaurav, or copy the email address.
+              </p>
+              <div class="form-success__actions">
+                <a href="mailto:gauravshinde8275@gmail.com" id="mailto-launch-link" class="btn btn-primary btn-sm">
+                  <span>Open in Email App</span>
+                </a>
+                <button type="button" id="form-reset-btn" class="btn btn-secondary btn-sm">
+                  <span>Send Another</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       7. FOOTER
+       ================================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#home" class="brand-logo" aria-label="CYBRIX Home">
+            <svg class="brand-logo__mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="foot-logo-grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#7DD3FC"/>
+                  <stop offset="55%" stop-color="#38BDF8"/>
+                  <stop offset="100%" stop-color="#0284C7"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="16" fill="#0B1220" stroke="url(#foot-logo-grad)" stroke-width="2.5"/>
+              <path d="M32 14L47.5 23V41L32 50L16.5 41V23L32 14Z" stroke="url(#foot-logo-grad)" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M39 27.8L32 23.8L24 28.4V35.6L32 40.2L39 36.2" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="40" cy="27.2" r="2.5" fill="#7DD3FC"/>
+              <circle cx="40" cy="36.8" r="2.5" fill="#38BDF8"/>
+            </svg>
+            <span>CYBRIX<span class="brand-logo__dot">.</span></span>
+          </a>
+          <p class="footer-tagline">
+            Building Ideas Into Digital Experiences. Personal student portfolio of Gaurav Shinde — CS &amp; Data Science Engineering.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills &amp; Tech</a></li>
+            <li><a href="#projects">Projects Showcase</a></li>
+            <li><a href="#education">Education Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Connect &amp; Resources</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/gauravshinde8275-pixel" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.instagram.com/itzz_gauravshinde/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/in/nakul-shelke-9113b6431" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:gauravshinde8275@gmail.com">gauravshinde8275@gmail.com</a></li>
+            <li><a href="assets/Gaurav-Shinde-Resume.pdf" download="Gaurav-Shinde-Resume.pdf" data-resume-download>Download Resume (PDF)</a></li>
+            <li><button type="button" data-print-resume>Print-Friendly View</button></li>
+            <li><button type="button" data-share-portfolio>Share Portfolio</button></li>
+            <li><button type="button" data-open-cmd>Command Palette (Ctrl+K)</button></li>
+            <li><button type="button" id="footer-back-to-top">Back to Top ↑</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> <strong>CYBRIX</strong> · Gaurav Shinde. All rights reserved.</p>
+        <p class="footer-credit">Designed for <strong>BEAUTY &amp; THE BUG</strong> · <strong>BEAUTY_04</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div
+    class="modal"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" id="modal-dialog" tabindex="-1">
+      <button type="button" class="icon-btn modal__close" data-modal-close aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="modal__media">
+        <img id="modal-image" src="" alt="" />
+      </div>
+
+      <div class="modal__gallery-thumbs" id="modal-gallery-thumbs" aria-label="Project gallery views"></div>
+
+      <div class="modal__body">
+        <div class="modal__meta-row">
+          <span class="status-badge" id="modal-status"></span>
+          <span class="tech-pill" id="modal-category"></span>
+          <span class="tech-pill" id="modal-year"></span>
+        </div>
+
+        <h3 class="modal__title" id="modal-title"></h3>
+        <p class="modal__summary" id="modal-summary"></p>
+
+        <div class="modal__tabs" role="tablist" aria-label="Case study sections">
+          <button type="button" class="modal-tab is-active" data-modal-tab="overview" role="tab" aria-selected="true">Overview</button>
+          <button type="button" class="modal-tab" data-modal-tab="case" role="tab" aria-selected="false">Challenge &amp; Solution</button>
+          <button type="button" class="modal-tab" data-modal-tab="features" role="tab" aria-selected="false">Features</button>
+        </div>
+
+        <div class="modal__section" id="modal-tab-panel"></div>
+
+        <div class="modal__section">
+          <h4>Technologies Used</h4>
+          <div class="tech-list" id="modal-tech"></div>
+        </div>
+
+        <div class="modal__footer">
+          <div class="modal__links" id="modal-links"></div>
+          <div class="modal__pager">
+            <button type="button" class="btn btn-secondary btn-sm" id="modal-prev" aria-label="Previous project">← Prev</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="modal-next" aria-label="Next project">Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back-to-Top Floating Button with Circular Progress Ring -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg class="back-to-top__ring" viewBox="0 0 52 52" aria-hidden="true">
+      <circle class="ring-track" cx="26" cy="26" r="24"/>
+      <circle class="ring-progress" id="btt-progress-circle" cx="26" cy="26" r="24"/>
+    </svg>
+    <svg class="back-to-top__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Accessible Toast Notifications -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Command Palette (Ctrl+K / Cmd+K) -->
+  <div class="cmd-overlay" id="cmd-palette" role="dialog" aria-modal="true" aria-label="Command palette" aria-hidden="true">
+    <div class="cmd-backdrop" data-cmd-close></div>
+    <div class="cmd-dialog">
+      <div class="cmd-search-bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" id="cmd-input" class="cmd-input" placeholder="Search commands, projects, themes, 3D modes..." autocomplete="off" aria-label="Search commands" />
+        <button type="button" class="btn btn-ghost btn-sm" data-cmd-close>Esc</button>
+      </div>
+      <div class="cmd-list" id="cmd-list" role="listbox" aria-label="Commands"></div>
+      <div class="cmd-footer">
+        <span>↑ ↓ Navigate · Enter Run</span>
+        <span>Tip: Try Ctrl+K anytime</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Portfolio FAQ Assistant (Clearly Labelled Local Rule-Based Guide) -->
+  <button type="button" class="faq-fab" id="faq-fab" aria-expanded="false" aria-controls="faq-drawer" aria-label="Open Portfolio FAQ Assistant">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+    </svg>
+    <span>FAQ Guide</span>
+  </button>
+
+  <aside class="faq-drawer" id="faq-drawer" aria-label="Portfolio FAQ Assistant" aria-hidden="true">
+    <div class="faq-header">
+      <div>
+        <div class="faq-header__title">Portfolio FAQ Assistant</div>
+        <span class="faq-header__badge">Local Rule-Based Guide · Not a Live AI Model</span>
+      </div>
+      <button type="button" class="icon-btn" id="faq-close" aria-label="Close FAQ assistant" style="width:34px;height:34px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="faq-messages" id="faq-messages" aria-live="polite"></div>
+    <div class="faq-chips" id="faq-chips"></div>
+    <form class="faq-form" id="faq-form">
+      <label for="faq-input" class="sr-only">Ask a question about CYBRIX</label>
+      <input type="text" id="faq-input" class="faq-input" placeholder="Ask about Gaurav, skills, projects..." autocomplete="off" />
+      <button type="submit" class="btn btn-primary btn-sm" style="min-height:40px">Ask</button>
+    </form>
+  </aside>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/scene3d.js"></script>
+  <script src="js/assistant.js"></script>
+  <script src="js/command.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
