@@ -1,5 +1,5 @@
 /* CYBRIX Minimal Offline-First Service Worker */
-const CACHE_NAME = 'cybrix-portfolio-v11';
+const CACHE_NAME = 'cybrix-portfolio-v13';
 const CORE_ASSETS = [
   './',
   './index.html',

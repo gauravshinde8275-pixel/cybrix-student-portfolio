@@ -365,7 +365,7 @@
           <div class="inspector-projects">${relatedHtml}</div>
           <div class="inspector-hint">
             ${ICONS.info}
-            <span>Honest qualitative stages — no fabricated percentages.</span>
+            <span>Select a skill tag to inspect.</span>
           </div>
         </div>
       `;

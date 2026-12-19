@@ -36,8 +36,17 @@
 
 @media (max-width: 979px) {
   .hero-3d-canvas {
-    width: min(460px, 112vw);
-    height: min(460px, 112vw);
+    width: min(400px, 100%);
+    height: min(400px, 100%);
+  }
+}
+
+@media (max-width: 480px) {
+  .portrait-stage {
+    width: min(272px, 76vw);
+  }
+  .portrait-orbit--tilted {
+    inset: -22px;
   }
 }
 

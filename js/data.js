@@ -45,9 +45,8 @@ window.CYBRIX_DATA = {
           name: 'Python',
           stage: 3,
           stageLabel: 'Practicing',
-          description:
-            'Used for scripting, foundational Data Science exploration, automation ideas, and prototyping AI-assisted study and workflow tools.',
-          milestone: 'Practicing clean functions, data handling, and beginner-to-intermediate automation scripts.',
+          description: 'Scripting, data basics, and AI-assisted study/workflow prototypes.',
+          milestone: 'Practicing clean functions and automation scripts.',
           focusAreas: ['Problem Solving', 'Scripting', 'Data Basics', 'AI Prototypes'],
           projects: ['smart-study-assistant', 'ai-video-editor']
         },
@@ -56,9 +55,8 @@ window.CYBRIX_DATA = {
           name: 'C',
           stage: 3,
           stageLabel: 'Practicing',
-          description:
-            'Core academic language for understanding memory, loops, conditionals, pointers, functions, and structured programming logic.',
-          milestone: 'First-year engineering lab exercises and structured logic foundations.',
+          description: 'Academic foundation for memory, pointers, loops, and structured logic.',
+          milestone: 'First-year engineering labs and logic exercises.',
           focusAreas: ['Structured Logic', 'Functions', 'Loops & Arrays', 'Memory Basics'],
           projects: []
         },
@@ -67,9 +65,8 @@ window.CYBRIX_DATA = {
           name: 'C++',
           stage: 2,
           stageLabel: 'Foundations',
-          description:
-            'Building object-oriented programming habits and algorithmic discipline to prepare for data structures and performance-oriented software.',
-          milestone: 'Transitioning from procedural C logic toward modular OOP concepts.',
+          description: 'Learning OOP and problem-solving speed for data structures.',
+          milestone: 'Moving from C basics to modular OOP.',
           focusAreas: ['OOP Basics', 'Syntax & Logic', 'Problem Solving'],
           projects: ['ai-video-editor']
         }
@@ -85,9 +82,8 @@ window.CYBRIX_DATA = {
           name: 'HTML5',
           stage: 4,
           stageLabel: 'Actively Using',
-          description:
-            'Semantic document architecture, accessible landmarks, validated forms, SEO metadata, Open Graph tags, and clean responsive structure.',
-          milestone: 'Applied across CYBRIX, Tours & Travelling, and Cafe Ordering websites.',
+          description: 'Semantic, accessible page structure, forms, and SEO metadata.',
+          milestone: 'Used in CYBRIX, Travel, and Cafe projects.',
           focusAreas: ['Semantic Tags', 'Accessibility', 'SEO Meta', 'Forms'],
           projects: ['tours-travelling', 'cafe-ordering', 'smart-study-assistant']
         },
@@ -96,9 +92,8 @@ window.CYBRIX_DATA = {
           name: 'CSS3',
           stage: 4,
           stageLabel: 'Actively Using',
-          description:
-            'Responsive Grid/Flexbox layouts, design-token custom properties, Dark/Light theme switching, 3D perspective depth, and reduced-motion animations.',
-          milestone: 'Built the complete dual Dark Premium & Light Minimal design system for CYBRIX.',
+          description: 'Responsive Grid/Flexbox, tokens, themes, and 3D hover polish.',
+          milestone: 'Powers CYBRIX dark/light themes and layout.',
           focusAreas: ['Design Tokens', 'Grid & Flexbox', 'Animations', 'Responsive UI'],
           projects: ['tours-travelling', 'cafe-ordering', 'smart-study-assistant']
         },
@@ -107,9 +102,8 @@ window.CYBRIX_DATA = {
           name: 'JavaScript',
           stage: 3,
           stageLabel: 'Practicing',
-          description:
-            'Interactive DOM architecture, real-time filtering and sorting, accessible modals, command palettes, Canvas graphics, and client-side validation.',
-          milestone: 'Powering CYBRIX interactive features, 3D projection canvas, and local FAQ guide.',
+          description: 'Interactive DOM logic, filters, modals, Canvas 3D, and validation.',
+          milestone: 'Drives CYBRIX interactions and FAQ guide.',
           focusAreas: ['DOM Events', 'State & Filters', 'Canvas 3D', 'Validation'],
           projects: ['tours-travelling', 'cafe-ordering', 'smart-study-assistant']
         },
@@ -118,9 +112,8 @@ window.CYBRIX_DATA = {
           name: 'Node.js',
           stage: 2,
           stageLabel: 'Foundations',
-          description:
-            'Exploring server-side JavaScript basics, local tooling scripts, static dev servers, and future API foundations for full-stack student apps.',
-          milestone: 'Used for local tooling scripts; planning REST API learning next.',
+          description: 'Server-side JS basics, local tooling, and future API fundamentals.',
+          milestone: 'Used for local scripts; REST APIs next.',
           focusAreas: ['Runtime Basics', 'Tooling Scripts', 'API Roadmap'],
           projects: ['smart-study-assistant']
         }
@@ -136,9 +129,8 @@ window.CYBRIX_DATA = {
           name: 'GitHub',
           stage: 3,
           stageLabel: 'Practicing',
-          description:
-            'Organizing project repositories, structured README documentation, version control basics, and deployment preparation for Vercel.',
-          milestone: 'Maintaining portfolio and project work under github.com/gauravshinde8275-pixel.',
+          description: 'Repos, README docs, version control, and Vercel deploy prep.',
+          milestone: 'Active at github.com/gauravshinde8275-pixel.',
           focusAreas: ['Version Control', 'Documentation', 'Deploy Prep'],
           projects: ['tours-travelling', 'cafe-ordering', 'smart-study-assistant', 'ai-video-editor']
         },
@@ -147,9 +139,8 @@ window.CYBRIX_DATA = {
           name: 'UI/UX Design',
           stage: 4,
           stageLabel: 'Actively Using',
-          description:
-            'Visual hierarchy, color contrast pairing, typography systems, micro-interactions, responsive layouts, and thoughtful light/dark mode consistency.',
-          milestone: 'Entry build for the BEAUTY & THE BUG — BEAUTY_04 Best UI Portfolio statement.',
+          description: 'Visual hierarchy, contrast, typography, and responsive layouts.',
+          milestone: 'Built for BEAUTY & THE BUG (BEAUTY_04).',
           focusAreas: ['Visual Hierarchy', 'Color Contrast', 'Typography', 'Micro-Interactions'],
           projects: ['tours-travelling', 'cafe-ordering', 'smart-study-assistant', 'ai-video-editor']
         },
@@ -158,9 +149,8 @@ window.CYBRIX_DATA = {
           name: 'Data Science',
           stage: 2,
           stageLabel: 'Foundations',
-          description:
-            'Core undergraduate branch focusing on structured data thinking, analysis fundamentals, visualization concepts, and Python-based exploration.',
-          milestone: 'First-year CS & Data Science academic curriculum track.',
+          description: 'Structured data thinking, Python analysis, and visualization basics.',
+          milestone: 'First-year CS & Data Science curriculum.',
           focusAreas: ['Data Thinking', 'Python Track', 'Analytics Concepts'],
           projects: ['smart-study-assistant']
         },
@@ -169,9 +159,8 @@ window.CYBRIX_DATA = {
           name: 'AI / Prompt Engineering',
           stage: 4,
           stageLabel: 'Actively Using',
-          description:
-            'Structuring clear prompts and AI-assisted development workflows (including Google Antigravity) to accelerate ideation, prototyping, debugging, and iteration.',
-          milestone: 'Applied during CYBRIX design iteration and Smart Study / Video Editor concepts.',
+          description: 'Clear prompting and AI-assisted building with Google Antigravity.',
+          milestone: 'Used across CYBRIX and AI app concepts.',
           focusAreas: ['Prompt Design', 'AI Workflows', 'Rapid Prototyping', 'Debugging'],
           projects: ['smart-study-assistant', 'ai-video-editor']
         }
@@ -215,16 +204,11 @@ window.CYBRIX_DATA = {
       image: 'assets/images/project-tours.jpg',
       imageAlt: 'UI showcase of the Tours and Travelling website featuring mountain and coastal destinations',
       keywords: 'tours travel vacation booking destinations itinerary mountain coastal html css js web',
-      summary:
-        'A responsive travel discovery and itinerary showcase website designed to help travelers browse curated mountain, coastal, and adventure packages effortlessly.',
-      problem:
-        'Many travel sites overload visitors with cluttered tables, dense pricing text, and weak visual storytelling, making destination discovery stressful on mobile screens.',
-      solution:
-        'Focused on clean destination cards with scenic photography, scannable itinerary pills (duration, terrain, highlights), generous spacing, and a streamlined booking inquiry section.',
-      outcome:
-        'A responsive, mobile-friendly frontend showcase structured cleanly for future CMS or live booking API integration.',
-      approach:
-        'Built with semantic HTML5, modular CSS Grid/Flexbox layouts, and clear typographic hierarchy tuned for desktop, tablet, and phone viewports.',
+      summary: 'Responsive travel discovery site with destination cards and itinerary pills.',
+      problem: 'Travel sites often overwhelm visitors with cluttered tables on mobile.',
+      solution: 'Clean destination cards, scannable itinerary badges, and a simple inquiry flow.',
+      outcome: 'Mobile-friendly showcase ready for future booking APIs.',
+      approach: 'Semantic HTML5 and CSS Grid tuned for phone, tablet, and desktop.',
       features: [
         'Destination discovery cards with itinerary tags & highlight previews',
         'Atmospheric hero section showcasing alpine and coastal escapes',
@@ -260,16 +244,11 @@ window.CYBRIX_DATA = {
       image: 'assets/images/project-cafe.jpg',
       imageAlt: 'UI showcase of the Cafe Ordering website featuring specialty coffee menu cards and cart sidebar',
       keywords: 'cafe coffee ordering menu cart espresso restaurant food frontend web',
-      summary:
-        'An editorial specialty cafe ordering experience combining atmospheric coffee photography, structured menu categories, and a live interactive order cart flow.',
-      problem:
-        'Digital food and cafe menus often sacrifice brand warmth for clunky, unappealing forms that slow down casual browsing and repeat ordering.',
-      solution:
-        'Paired an editorial dark-espresso aesthetic and warm amber accents with clean categorized menu cards and an always-clear order cart summary sidebar.',
-      outcome:
-        'A cohesive specialty cafe interface demonstrating clean visual branding paired with practical cart-management interaction logic.',
-      approach:
-        'Designed mobile-first touch targets, clear price hierarchy, and straightforward add/remove quantity logic keeping the checkout path intuitive.',
+      summary: 'Specialty cafe menu and interactive order cart with warm editorial UI.',
+      problem: 'Many cafe menus feel clunky and lose brand warmth on mobile.',
+      solution: 'Categorized coffee cards paired with a clean live cart sidebar.',
+      outcome: 'Cohesive digital menu with smooth add/remove order logic.',
+      approach: 'Mobile-first touch targets, clear pricing, and simple cart updates.',
       features: [
         'Categorized digital menu for espresso, cold brews, and baked items',
         'Interactive order cart sidebar with quantity & subtotal updates',
@@ -305,16 +284,11 @@ window.CYBRIX_DATA = {
       image: 'assets/images/project-study.jpg',
       imageAlt: 'UI showcase of the Smart Study Assistant dashboard with Pomodoro timer, streaks, and flashcards',
       keywords: 'smart study assistant pomodoro flashcards tasks streaks analytics ai python productivity',
-      summary:
-        'An AI-assisted study workspace tailored for engineering students — combining focus timers, task checklists, flashcards, and habit streak analytics in one clean hub.',
-      problem:
-        'Switching between separate timer apps, to-do lists, flashcard decks, and note files creates constant friction during exam prep and coding lab weeks.',
-      solution:
-        'Designed a unified glassmorphic dashboard placing a circular Pomodoro focus timer, prioritized task list, revision flashcards, and streak visuals side by side.',
-      outcome:
-        'Currently in active development — UI dashboard direction defined, planning local persistence and future Node.js / Python quiz features.',
-      approach:
-        'Blending clean data-dashboard aesthetics with calming electric-blue and soft-violet accents so students can stay focused during long study blocks.',
+      summary: 'Student study hub with Pomodoro timer, tasks, flashcards, and streaks.',
+      problem: 'Juggling separate timer, task, and note apps breaks focus.',
+      solution: 'Unified dashboard placing timers, checklists, and flashcards together.',
+      outcome: 'Active build — planning local storage and quiz features next.',
+      approach: 'Calm dark-glass workspace built for long engineering study sessions.',
       features: [
         'Circular Pomodoro focus timer with work and break session cues',
         'Daily study task checklist grouped by priority',
@@ -350,16 +324,11 @@ window.CYBRIX_DATA = {
       image: 'assets/images/project-video.jpg',
       imageAlt: 'UI showcase of the AI Reference Video Editing Software with timeline, preview monitor, and style match panel',
       keywords: 'ai reference video editing software timeline color grade waveform python cpp prototype',
-      summary:
-        'A reference-driven video editing concept where creators provide a style reference clip and receive AI-guided pacing cuts, waveform alignment, and color-grade matching.',
-      problem:
-        'Achieving consistent color grading, pacing rhythm, and audio-synced cuts manually takes hours of trial and error for student video creators.',
-      solution:
-        'Conceptualized a familiar dark multi-track timeline paired with an AI Style Match panel offering tone-curve visual matching and grade controls inspired by a chosen reference clip.',
-      outcome:
-        'UI prototype and architecture concept completed; serving as a long-term R&D project bridging creative tools, Python/C++ media pipelines, and AI.',
-      approach:
-        'Designed a distraction-free low-glare studio workspace keeping the preview monitor central, tracks organized below, and reference-matching sliders accessible on the side.',
+      summary: 'Reference-guided video editor concept with AI pacing and color matching.',
+      problem: 'Manual color grading and beat-synced cuts take hours for creators.',
+      solution: 'Multi-track timeline paired with an AI Style Match grading panel.',
+      outcome: 'UI prototype complete; long-term R&D into Python/C++ media tools.',
+      approach: 'Low-glare studio layout keeping the preview and tracks front and center.',
       features: [
         'Multi-track editing timeline concept with distinct clip blocks',
         'Audio waveform visualization lane for beat-synced cut alignment',
@@ -387,12 +356,11 @@ window.CYBRIX_DATA = {
       kind: 'Education · Active',
       title: 'First-Year Engineering — Computer Science & Data Science',
       organization: 'Undergraduate Engineering Track',
-      summary:
-        'Building strong foundations in computing, mathematics, programming logic, and data-driven problem solving while creating real portfolio projects alongside coursework.',
+      summary: 'Core computing, math, programming logic, and data foundations.',
       highlights: [
-        'Core branch focus on Computer Science fundamentals & Data Science principles',
-        'Hands-on practice with structured programming in C, C++, and Python',
-        'Applying classroom logic directly to web interfaces and software concepts'
+        'Computer Science & Data Science branch focus',
+        'Structured labs in C, C++, and Python',
+        'Turning coursework into practical web builds'
       ]
     },
     {
@@ -400,38 +368,35 @@ window.CYBRIX_DATA = {
       kind: 'Skill Milestone',
       title: 'Programming & Modern Web Development',
       organization: 'Self-Directed Learning & Projects',
-      summary:
-        'Expanded from console programming fundamentals into designing responsive, accessible, interactive web experiences using HTML5, CSS3, JavaScript, and early Node.js exploration.',
+      summary: 'Expanded from console logic into responsive HTML, CSS, and JS apps.',
       highlights: [
-        'Built Tours & Travelling Website and Cafe Ordering Website interfaces',
-        'Adopted semantic HTML, CSS design tokens, and mobile-first responsive grids',
-        'Started organizing projects cleanly on GitHub with proper documentation'
+        'Built Tours & Travelling and Cafe Ordering UIs',
+        'Mastered tokens, Grid/Flexbox, and mobile layouts',
+        'Documented projects cleanly on GitHub'
       ]
     },
     {
       period: '2026',
       kind: 'Competition Entry',
       title: 'CYBRIX Portfolio — BEAUTY & THE BUG',
-      organization: 'BEAUTY_04 — Best UI: Personal Student Portfolio Page',
-      summary:
-        'Architected CYBRIX with dual Dark Premium & Light Minimal themes, real-time 3D interactive projection canvas, Ctrl+K command palette, accessible patterns, and AI-assisted development workflows via Google Antigravity.',
+      organization: 'BEAUTY_04 — Best UI Portfolio Page',
+      summary: 'Built CYBRIX with Sky Blue themes, 3D stage, and Ctrl+K launcher.',
       highlights: [
-        'Honest skill stage ecosystem, searchable project showcase, and case-study modals',
-        'Zero-dependency 3D stage (Core, Cube, Helix) with drag-to-spin inertia',
-        'PWA offline manifest, custom 404 page, SEO structured data, and print-ready CSS'
+        'Honest skill stages & searchable case studies',
+        'Interactive 3D Core / Cube / Helix canvas',
+        'PWA, custom 404, SEO & print-ready CSS'
       ]
     },
     {
       period: 'Next Horizon',
       kind: 'Future Roadmap',
-      title: 'Full-Stack Engineering, Data Science & AI',
+      title: 'Full-Stack, Data Science & AI',
       organization: 'Ongoing Growth Goals',
-      summary:
-        'Committed to evolving CYBRIX continuously throughout engineering with deeper backend builds, verified certifications, hackathon entries, and real-world collaborations.',
+      summary: 'Growing CYBRIX with backends, hackathons, and verified credentials.',
       highlights: [
-        'Develop full-stack applications with Node.js, Python, and databases',
-        'Deepen hands-on Data Science workflows and practical AI systems',
-        'Earn verified certifications and contribute to hackathons & team projects'
+        'Node.js & Python full-stack APIs',
+        'Data Science pipelines & AI workflows',
+        'Hackathons, internships & team builds'
       ]
     }
   ],
@@ -443,24 +408,21 @@ window.CYBRIX_DATA = {
       status: 'Submitted / Active',
       title: 'BEAUTY & THE BUG — BEAUTY_04',
       org: 'UI Design Competition · Best UI: Personal Student Portfolio Page',
-      summary:
-        'Built the CYBRIX portfolio end-to-end featuring dual Dark Premium & Light Minimal themes, a zero-dependency interactive 3D hero stage, Ctrl+K command palette, and full responsive QA verification.'
+      summary: 'CYBRIX entry featuring Sky Blue themes, 3D stage, and responsive polish.'
     },
     {
       kind: 'Digital Identity',
       status: 'Launched',
-      title: 'CYBRIX Personal Brand & Portfolio',
+      title: 'CYBRIX Personal Brand',
       org: 'Independent Engineering Project',
-      summary:
-        'Designed a maintainable, data-driven portfolio architecture (js/data.js) engineered to grow continuously with new projects, certifications, and milestones each semester.'
+      summary: 'Data-driven portfolio built to evolve cleanly every semester.'
     },
     {
       kind: 'Certifications Roadmap',
       status: 'Upcoming',
-      title: 'Verified Credentials & Courses',
-      org: 'CS, Data Science & Full-Stack Track',
-      summary:
-        'No fabricated certificates are listed here. Verified completion certificates in Python, Data Science, Web Development, and Git/GitHub will be added directly as earned.'
+      title: 'Verified Credentials',
+      org: 'CS, Data Science & Full-Stack',
+      summary: 'Verified certificates will be added here as completed.'
     }
   ],
 
